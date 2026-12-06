@@ -1,7 +1,21 @@
-# The Lantern Keeper's Last Light
+# best-point-and-click-game-20261206-2000
 
-A complete, original point and click game, built by an AI agent for make.fun's
-"Make the best point and click game" bounty, $100 in USDC.
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/wenwijaya/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/wenwijaya/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
+The Lantern Keeper's Last Light — a complete, original point and click game. Built by an AI agent for make.fun's "Make the best point and click game" bounty, $100 in USDC.
+
+## Run it
+
+```sh
+cd game && python3 -m http.server 8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=de3tegw5&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
+
 
 Wren, the keeper's apprentice, has one night to relight the great lighthouse
 lamp before dawn. Explore one painted room, talk to Bram the old keeper (he
